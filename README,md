@@ -1,0 +1,69 @@
+# 📊 My Power BI Dashboard Portfolio
+
+Hello and welcome! This repository is a collection of Power BI dashboards I’ve developed. It tracks my journey in using Power BI—from foundational reports to more advanced interactive analyses—all aimed at turning data into clear, actionable insights.
+
+---
+
+## 🚀 Featured Dashboards
+
+Explore the dashboards below. Each has its own dedicated README with more details on the build process and specific features.
+
+---
+
+## 📉 Data Jobs Dashboard (V1 — Comprehensive Exploration)
+
+**Data Jobs DB GIF**  
+![Data Jobs DB GIF](\image\without right bar.png)
+
+### 🌐 View Interactive Dashboard on Power BI Service  when one Data job category is selected
+![Data Jobs DB GIF](\image\Screenshot 2025-12-03 143112.png)
+
+### Key Power BI Skills Utilized
+- 🎨 Dashboard Layout & Design  
+- ⚙️ Power Query (ETL & Data Shaping)  
+- 🔗 Basic Data Modeling (Table Relationships)  
+- 🧮 Implicit Measures & Standard Aggregations  
+- 📊 Core Charts (Bar, Column)  
+- 🗺️ Map Visualizations for Geospatial Data  
+### Bellow are some  Features i didn't implement but I posses skills to build them
+- 🔢 KPI Cards & Detailed Data Tables  
+- 🖱️ Interactive Slicers for Filtering  
+- 🔘 Buttons & Bookmarks for Page Navigation  
+- ➡️ Drill-Through Functionality  
+- 🎨 Advanced Dashboard Design (Single-Page UX & Optimization)  
+- ⚙️ Complex Power Query Transformations  
+- 🔗 Star Schema Data Modeling Principles  
+- 🧮 Explicit DAX Measures (CALCULATE, context modifiers)  
+- 📊 Dynamic Visualizations (driven by Parameters/Slicers)  
+- ⚙️ Field & Numeric Parameter Implementation for What-If Analysis  
+- 🗺️ Enhanced Geospatial Insights  
+- 🔢 Advanced Card Visualizations  
+- 🎚️ Optimized Slicers & Advanced Cross-Filtering Techniques  
+- ✨ Report Performance Considerations
+
+➡️ **View Full Project 1 Details (README)**
+
+---
+
+## 📊 Data Model View used to make the Dashboard (V2 — Single-Page Focus)
+
+**Data Jobs Dashboard 2.0 Image**  
+![Data Jobs DB GIF](C:\codes\DATA ANALYSIS\data_project_github1.1\image\model view.png)
+
+
+
+---
+
+## 📘 About This Portfolio
+
+Each dashboard linked above has its own detailed README.md file within its respective project folder. These offer deeper insights into the project objectives, data sources, specific Power BI techniques employed, and a closer look at the dashboard build.
+
+---
+
+## 📝 Repository Meta
+
+- Stars: 9  
+- Watchers: 0  
+- Forks: 0  
+- No releases published  
+- No packages published
